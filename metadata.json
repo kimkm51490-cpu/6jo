@@ -1,0 +1,6 @@
+{
+  "name": "과제 플래너",
+  "description": "대학생을 위한 깔끔하고 읽기 쉬운 한국어 과제 관리 플래너",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
